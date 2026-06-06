@@ -9,5 +9,40 @@ wheels/
 # Virtual environments
 .venv
 
+# Environment and config
 .env
-README.md
+.env.local
+
+# Project specific
+note.md
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Caching
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+*.log
+logs/
+
+# System files
+*.pid
